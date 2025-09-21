@@ -37,7 +37,7 @@ source flaskenv/bin/activate
 pip3 install flask
 pip install -r requirements.txt
 
-git clone https://github.com/atulkamble/linux-monitor-dashboard.git
+git clone https://github.com/kpratikshak/Linux-Monitor-Dashboard.git
 cd labex-linux-monitor
 ```
 
